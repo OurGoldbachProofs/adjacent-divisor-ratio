@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-14T04:28:35.286185+00:00",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_exe_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "modules": 349,
+  "mode": "Direct lean --trust=0. Rechecked source and cached object digests for the dependency closure. Compiled the isolated entry point(s) and a separate importing audit.",
+  "checks": {
+    "lean/Results.lean": {
+      "sha256": "560e416e707a15e3b0edc5f9e8acefeea33dd14155e1f907ace9c565cb0e5770",
+      "exit": 0
+    },
+    "lean/Constant.lean": {
+      "sha256": "11ed1d092fc7da79aa125dcddc40f2516b3d125ebb7e189478b38b75ced4877f",
+      "exit": 0
+    },
+    "Audit.lean": {
+      "sha256": "2724bb006cfa6b59317c32141ca26e16635b03ed55990ca08f627c89a95d9a91",
+      "exit": 0
+    }
+  },
+  "axioms": {
+    "AllScalesEPSElliott.Community.proved_mod_five_theta_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_coleman_vk_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_mrt_short_exp_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AllScalesEPSElliott.Community.proved_oai007_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ElliottItem1.adjacent_divisor_ratio_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ElliottItem1.adjacent_divisor_ratio_central_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TwoPoint.RecheckItem1.expanded_adjacent_divisor_ratio_central": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ElliottItem1.adjacent_divisor_ratio_with_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
